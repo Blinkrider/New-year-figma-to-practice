@@ -1,0 +1,366 @@
+/* Universal New Year */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+main>* {
+    margin-bottom: 120px;
+}
+
+main {
+    max-width: 1320px;
+    margin: auto;
+}
+
+
+
+/* Shared Style */
+.cover-title,
+.cover-title-sub,
+.mid-title,
+.annu-sub,
+.holi-title-h,
+.news-title {
+    font-family: "Merriweather", serif;
+}
+
+.middle,
+.mid-p,
+.btn,
+.lower-time,
+.annu-title,
+.annu-p,
+.annu-year,
+.holi-title,
+.holi-des,
+.prot-title,
+.prot-des,
+footer,
+.info-des,
+.bottom-des {
+    font-family: "Inter", sans-serif;
+}
+
+.middle-title,
+.middle-p,
+.red,
+.annu-title {
+    color: #FF0000;
+}
+
+/* cover img style */
+.cover {
+    margin-top: 50px;
+    border-radius: 16px;
+    min-height: 600px;
+    background: linear-gradient(180deg, rgba(7, 2, 17, 1), rgba(7, 2, 17, 0)), url('./new-year-offer-resources/images/Banner\ Image.png');
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 16px;
+}
+
+.cover-title {
+    font-size: 32px;
+}
+
+.cover-title-sub {
+    font-size: 72px;
+    line-height: 1.1;
+
+}
+
+/* middle part */
+.middle {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 48px;
+    text-align: center;
+}
+
+.middle-title {
+    font-weight: 800;
+    font-size: 88px;
+}
+
+.middle-p {
+    font-weight: 500;
+    font-size: 24px;
+    margin-bottom: 16px;
+}
+
+.middle-sub {
+    font-weight: 700;
+    font-size: 48px;
+}
+
+/* mid-cover section */
+.mid-cover {
+    padding: 60px 138px 60px 126px;
+    background: linear-gradient(90deg, rgba(7, 2, 17, 1), rgba(7, 2, 17, 0)), url('./new-year-offer-resources/images/Vectorrr.png');
+    background-size: cover;
+    background-position: center;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    color: white;
+}
+
+.mid-title {
+    font-size: 64px;
+    margin-bottom: 24px;
+}
+
+.mid-p {
+    font-size: 18px;
+    color: rgba(255, 255, 255, 0.8);
+    margin-bottom: 48px;
+}
+
+.btn {
+    border: none;
+    background: transparent;
+    color: white;
+    margin-left: 32px;
+    font-size: 20px;
+}
+
+/* lower-time */
+.lower-time {
+    background: linear-gradient(180deg, rgba(255, 0, 0, 0.1), rgba(255, 0, 0, 0));
+    padding: 100px 386px;
+    text-align: center;
+    border-radius: 16px;
+
+}
+
+.time {
+    font-weight: 500;
+    font-size: 32px;
+    line-height: 1.5;
+}
+
+.red-btn {
+    padding: 16px 32px;
+    border: none;
+    border-radius: 8px;
+    margin-top: 48px;
+    background-color: #FF0000;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+
+}
+
+/* announcement section */
+.announcement {
+    display: flex;
+    align-items: flex-start;
+
+}
+
+.annu-title {
+    font-weight: 500;
+    font-size: 24px;
+    margin-bottom: 16px;
+
+}
+
+.annu-sub {
+    color: black;
+    font-size: 48px;
+    margin-bottom: 22px;
+}
+
+.annu-p {
+    font-size: 24px;
+    color: rgba(7, 2, 17, 0.6);
+}
+
+.annu-year {
+    color: #FF0000;
+    font-size: 48px;
+    font-weight: bold;
+    margin-bottom: 16px;
+}
+
+.annunc:nth-child(1) {
+    margin-right: 70px;
+}
+
+.annunc:nth-child(2) img {
+    border-radius: 50%;
+    border: #FF0000 solid 10px;
+    padding: 20px;
+    margin-right: 118px;
+
+}
+
+.annunc:nth-child(3) img {
+    margin-top: 43px;
+
+}
+
+/* HOLIDAY Section */
+.HOLIDAY {
+    text-align: center;
+    line-height: 1.5;
+    background-image: url('./new-year-offer-resources/images/Rectangle\ 2.png');
+    background-repeat: no-repeat;
+    background-position: bottom;
+    background-size: 100% auto;
+}
+
+.holi-title {
+    font-weight: 500;
+    font-size: 24px;
+}
+
+.holi-title-h {
+    font-size: 72px;
+}
+
+.holi-des {
+    color: rgba(7, 2, 17, 0.6);
+    font-weight: 500;
+    font-size: 20px;
+    max-width: 800px;
+    margin: 0 auto 64px;
+    line-height: 1.6;
+}
+
+.holi-img {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 64px;
+}
+
+.holi-box:nth-child(2) img {
+    margin-bottom: 60px;
+}
+
+/* portfolio Section */
+.prot-title {
+    color: #FF0000;
+    font-weight: 500;
+    font-size: 24px;
+}
+
+.prot-title-head {
+    font-size: 48px;
+    margin-top: 16px;
+}
+
+.prot-des {
+    color: rgba(7, 2, 17, 0.6);
+    font-size: 20px;
+    max-width: 896px;
+    margin-top: 22px;
+}
+
+.portfolio-box {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    border-radius: 16px;
+    margin-top: 48px;
+}
+
+/* Newsletter */
+.newsletter {
+    background-color: rgba(255, 0, 0, 0.05);
+    padding: 80px 212px;
+    border-radius: 16px;
+    text-align: center;
+
+}
+
+.news-title {
+    font-size: 48px;
+    margin-top: 40px;
+}
+
+.news-desc {
+    max-width: 600px;
+    text-align: center;
+    color: rgba(7, 2, 17, 0.6);
+    margin: 22px auto 48px;
+}
+
+.subscribe-form input[type="email"] {
+    font-family: "Inter", sans-serif;
+    border: none;
+    padding: 25px 32px;
+    outline: none;
+    border-radius: 50px 0 0 50px;
+    background-color: white;
+    width: 300px;
+}
+
+.subscribe-form input[type="submit"] {
+    font-family: "Inter", sans-serif;
+    border: none;
+    padding: 25px 32px;
+    outline: none;
+    border-radius: 0 50px 50px 0;
+    background-color: white;
+    background-color: #FF0000;
+    margin-left: -3px;
+    width: 150px;
+
+}
+
+/* footer section */
+footer {
+    background-color: rgba(7, 2, 17, 1);
+    color: white;
+    padding: 120px 140px;
+
+}
+
+.info-footer {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1185px;
+}
+
+.contact-info div {
+    display: flex;
+    gap: 16px;      
+    margin-bottom: 6px;
+    align-items: center;
+}
+
+.info-des{
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 1.5;
+}
+.social-media {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+}
+
+.footer-line {
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    margin: 45px 0;
+}
+/* footer bottom */
+.bottom{
+    display: flex;
+    justify-content: space-between;
+}
+.bottom-des{
+    font-size:20px;
+    font-weight: 500;
+}
